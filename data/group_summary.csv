@@ -1,0 +1,3 @@
+"performance_group","gozlem","ortalama_ll","ortalama_hl","ortalama_fark","ortalama_postseason","medyan_postseason","sd_postseason"
+"LL <= HL",40,130.275,168.925,-38.65,125.125,128,47.6171631953147
+"LL > HL",30,142.8,93.8,49,125.366666666667,116.5,39.4920186902352
